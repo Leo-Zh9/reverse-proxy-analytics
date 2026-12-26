@@ -11,7 +11,7 @@ direct=$1 through=$2 rounds=${3:-5}
 shift 3 || true
 paths=("$@")
 [ ${#paths[@]} -eq 0 ] && paths=(/ /robots.txt)
-ua="vantage-probe-bot/1 (+https://github.com/Leo-Zh9/Vantage)"
+ua="vantage-probe-bot/1 (+https://github.com/Leo-Zh9/reverse-proxy-analytics)"
 one() { # via base path
   local extra=()
   [ "$1" = direct ] && [ -n "${PROBE_BYPASS:-}" ] && extra=(-H "x-vercel-protection-bypass: $PROBE_BYPASS")

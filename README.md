@@ -1,6 +1,6 @@
-# Vantage
+# Vantage: Reverse Proxy & Traffic Analytics
 
-[![CI](https://github.com/Leo-Zh9/Vantage/actions/workflows/ci.yml/badge.svg)](https://github.com/Leo-Zh9/Vantage/actions/workflows/ci.yml)
+[![CI](https://github.com/Leo-Zh9/reverse-proxy-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/Leo-Zh9/reverse-proxy-analytics/actions/workflows/ci.yml)
 
 A Go reverse proxy that computes **real-time traffic analytics and rate limiting in constant memory**.
 
@@ -48,7 +48,7 @@ static binary.
 With Docker, from a fresh clone:
 
 ```bash
-git clone https://github.com/Leo-Zh9/Vantage && cd Vantage
+git clone https://github.com/Leo-Zh9/reverse-proxy-analytics && cd reverse-proxy-analytics
 docker compose up
 ```
 
